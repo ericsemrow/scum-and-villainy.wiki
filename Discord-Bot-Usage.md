@@ -7,6 +7,8 @@
 ## Current commands
 
 ### Actions:
+#### `![action] [number of dice]`
+
 Scum and Villainy has 12 basic actions. Since the number of d6s you roll is often not the number in your stat block these rolls are not based on your current sheet. Rather you'll roll `![action] [num of dice]`
 
 Actions include: attune, command, consort, doctor, hack, helm, rig, scramble, scrap, skulk, study, and sway
